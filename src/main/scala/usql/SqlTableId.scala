@@ -7,7 +7,6 @@ package usql
  * @param quoted
  *   if true, the identifier will be quoted.
  */
-@throws[IllegalArgumentException]("If name contains a \"")
 case class SqlTableId(name: String, quoted: Boolean) {
   require(!name.contains("\""), "Identifiers may not contain \"")
 
