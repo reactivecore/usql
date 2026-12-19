@@ -14,7 +14,6 @@ trait SqlColumnIdentifying {
  * @param quoted
  *   if true, the identifier will be quoted.
  */
-@throws[IllegalArgumentException]("If name contains a \"")
 case class SqlColumnId(name: String, quoted: Boolean, alias: Option[String] = None) extends SqlColumnIdentifying {
   require(!name.contains("\""), "Identifiers may not contain \"")
 
